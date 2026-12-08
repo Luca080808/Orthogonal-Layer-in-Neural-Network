@@ -1,6 +1,6 @@
 # Orthogonal-Layer-in-Neural-Network
 
-This repository accompanies Marin Matei-Luca’s paper [*Differentiable Polynomial Polar Layers: Convergence, loss gradients, and an invertibility safeguard* (Academia.edu)](https://www.academia.edu/183153871/Differentiable_Polynomial_Polar_Layers_Convergence_loss_gradients_and_an_invertibility_safeguard).
+This repository accompanies the paper [*Differentiable Polynomial Polar Layers: Convergence, loss gradients, and an invertibility safeguard*](https://www.academia.edu/183153871/Differentiable_Polynomial_Polar_Layers_Convergence_loss_gradients_and_an_invertibility_safeguard).
 
 The PyTorch notebook compares two implementations of an orthogonal layer in a Fashion-MNIST classifier. One computes the polar factor of a trainable matrix using singular value decomposition (SVD). The other approximates it with a quintic Newton–Schulz iteration. The notebook checks the loss gradients and profiles the forward and backward passes.
 
